@@ -1,0 +1,10 @@
+Summary,Description,Issue Type
+Draft Acceptance Test Plan,"""Creating a formal document with scenarios and pass/fail criteria before anyone runs UAT.""",Task
+Run UAT Scenarios for Login Feature,"""Stakeholders will execute UAT scenarios and give sign-off.""",Task
+Draft System Test Plan,Planning system-level tests to ensure the overall product matches requirements.,Task
+Write Integration Test Cases for Auth and Profile Modules,"""Defining integration scenarios before running them to ensure modules talk to each other properly.""",Task
+Define Unit Test Cases for Password Validation,"""Writing unit test cases alongside module design for password strength criteria.""",Task
+Execute Unit Tests for Password Validation,"""Running unit tests after the password field code has been written.""",Task
+Execute Integration Test Suite for Auth and Profile Modules,"""Running integration tests on connected modules to ensure secure data flow.""",Task
+Perform System-Wide Security Scan,"""Testing the full integrated system against vulnerabilities and unauthorized access.""",Task
+Conduct Exploratory Testing on Registration Flow,"""Exploring a working registration flow without a strict script to find edge-case bugs.""",Task
